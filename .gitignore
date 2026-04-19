@@ -12,6 +12,8 @@ target/
 *.iws
 *.iml
 *.ipr
+*.idea
+*out
 
 ### Eclipse ###
 .apt_generated
@@ -34,8 +36,7 @@ build/
 
 ### VS Code ###
 .vscode/
-.idea
-out
+
 
 
 ### Mac OS ###
